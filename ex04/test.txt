@@ -1,0 +1,35 @@
+hello world
+hello hello hello
+This line has hello in the middle.
+hello at the beginning of this line
+This line ends with hello
+hello, hello. hello! hello?
+No target word here.
+HELLO should not be replaced if the search is lowercase hello.
+heLLo should also not be replaced if the search is exactly hello.
+say hello to the world, and the world says hello back.
+hellohellohello
+hello hellohello hello
+ahello bhello chello
+hello-a hello_b hello.c
+There are spaces before hello and after hello    
+    hello is after leading spaces.
+Tabs may appear before hello if your editor keeps them.
+Numbers: hello123 123hello 123hello456
+Repeated sentence: hello world, hello world, hello world.
+Short words: he hell hello helloo ohello
+Symbols: [hello] (hello) {hello} <hello>
+Quotes: "hello" 'hello' `hello`
+File paths: /tmp/hello/path and ./hello/file
+Mixed text: abc hello def hello ghi hello jkl
+Line with only target:
+hello
+Line with target twice and punctuation:
+hello...hello
+Line with target separated by commas:
+hello,hello,hello
+Line with target and French:
+bonjour hello salut hello
+Line with target and emoji:
+hello 🙂 hello 🚀 hello
+Last normal line with hello near the end hello
